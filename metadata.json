@@ -1,0 +1,8 @@
+{
+  "name": "Remix Genesis World",
+  "description": "An autonomous civilization simulation engine and experimental sandbox world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
